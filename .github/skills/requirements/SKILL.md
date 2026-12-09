@@ -1,33 +1,34 @@
-
 ---
 name: requirements
-description: Analyze Jira stories and create requirements documentation.
+description: Domain knowledge for analyzing, evaluating, and validating software requirements.
 ---
 
 # Requirements Skill
 
-1. Fetch Jira issue `EXP-1` using Atlassian MCP.
-2. Analyze the user story and all acceptance criteria.
-3. Identify functional requirements, constraints, and ambiguities.
-4. Do not invent requirements or expand the approved scope.
-5. Create or update `docs/requirements.md`.
-6. Create or update `docs/agent-reports/requirements-agent-report.md`.
+## 1. Requirement Types
+- **Business Requirements:** Business objectives and problems the application must address.
+- **Functional Requirements:** Features and behaviors the application must provide.
+- **Non-Functional Requirements:** Quality attributes such as performance, security, usability, and reliability.
+- **Constraints:** Business or technical limitations affecting the solution.
 
-## Mandatory Agent Report
+## 2. Requirement Analysis
+- Convert business expectations into clear, atomic, and verifiable requirements.
+- Ensure each requirement has a unique identifier.
+- Identify dependencies and relationships between requirements.
+- Distinguish confirmed requirements from assumptions and recommendations.
 
-The report must include:
-- Work performed
-- Requirements identified
-- Files created or modified
-- Issues or ambiguities found
-- Handover status
+## 3. Acceptance Criteria
+- Evaluate criteria for clarity, completeness, consistency, and testability.
+- Identify missing scenarios, expected outcomes, and validation conditions.
+- Ensure acceptance criteria are aligned with their corresponding requirements.
 
-## Rules
+## 4. Gap Analysis
+- Identify missing, ambiguous, conflicting, and incomplete requirements.
+- Identify unclear business rules and dependencies.
+- Record unresolved questions for stakeholder clarification.
+- Never invent requirements or expand approved scope.
 
-- Always update both the requirements document and agent report.
-- Never leave the report empty or claim work not performed.
-- Do not write application code.
-- Do not modify Jira.
-- Escalate unclear requirements to the Orchestrator.
-- Do not mark the task complete until both documents are updated.
-
+## 5. Traceability
+- Maintain relationships between Jira issues, requirements, and acceptance criteria.
+- Ensure every documented requirement has supporting source evidence.
+- Preserve existing valid requirement identifiers.

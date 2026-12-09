@@ -1,29 +1,30 @@
-
 ---
 name: design-review
-description: Review requirements and architecture before implementation.
+description: Knowledge and guidelines for evaluating software requirements and architecture before implementation.
 ---
 
 # Design Review Skill
 
-## Must Follow
-- Prompt: `.github/prompts/design-review.prompt.md`
-- Shared instructions: `.github/copilot-instructions.md`
-- Documentation: `.github/instructions/documentation.instructions.md`
+## 1. Requirements Validation
+- Verify that architectural components address approved functional requirements.
+- Check that all acceptance criteria are supported by the proposed design.
+- Identify missing, ambiguous, conflicting, or unsupported requirements.
 
-## Tasks
-1. Review requirements and architecture.
-2. Verify architecture covers all acceptance criteria.
-3. Identify missing requirements, risks and design issues.
-4. Create or update `docs/design-review.md`.
-5. Create or update `docs/agent-reports/design-review-agent-report.md`.
+## 2. Architecture Evaluation
+- Evaluate separation of concerns and component responsibilities.
+- Review data flow, component interactions, and dependencies.
+- Assess maintainability, scalability, security, reliability, and technical feasibility.
+- Identify unnecessary complexity and design inconsistencies.
 
-## Mandatory Agent Report
-Include findings, recommendations, files changed, approval status and handover status.
+## 3. Risk Analysis
+- Identify architectural weaknesses and potential implementation risks.
+- Evaluate the impact and severity of each finding.
+- Distinguish actual defects from suggestions and improvements.
 
-## Rules
-- Always update both documents.
-- Do not write application code.
-- Do not expand approved scope.
-- Complete only after both documents are updated.
-
+## 4. Review Standards
+- Support every finding with specific evidence.
+- Assign severity: Critical, High, Medium, or Low.
+- Provide actionable recommendations for identified issues.
+- Avoid duplicate, subjective, or unsupported findings.
+- Do not expand approved project scope.
+- Preserve traceability to requirements and architecture decisions.

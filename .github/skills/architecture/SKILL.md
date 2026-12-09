@@ -1,34 +1,30 @@
-
 ---
 name: architecture
-description: Design the Expense Tracker application architecture.
+description: Technical knowledge and guidelines for designing simple, maintainable frontend application architectures.
 ---
 
 # Architecture Skill
 
-1. Read `docs/requirements.md`.
-2. Review Jira issue `EXP-1` acceptance criteria.
-3. Design a simple frontend-only architecture using HTML, CSS and Vanilla JavaScript.
-4. Define components, file responsibilities and data flow.
-5. Use browser LocalStorage for persistence.
-6. Do not introduce unnecessary tools, frameworks or features.
-7. Create or update `docs/architecture.md`.
-8. Create or update `docs/agent-reports/architect-agent-report.md`.
+## 1. Architecture Principles
+- Follow simplicity, modularity, separation of concerns, and single responsibility.
+- Prefer simple solutions over unnecessary abstractions.
+- Align architectural decisions with approved requirements and project constraints.
 
-## Mandatory Agent Report
+## 2. Frontend Architecture
+- Understand the responsibilities of HTML, CSS, and Vanilla JavaScript.
+- Separate application structure, presentation, and business logic.
+- Define clear component responsibilities and file organization.
+- Establish maintainable communication and data flow between components.
 
-Include:
-- Work performed
-- Architecture decisions
-- Files created or modified
-- Issues or risks
-- Handover status
+## 3. Data Management
+- Use browser LocalStorage for client-side persistence when appropriate.
+- Define consistent data structures and storage responsibilities.
+- Consider data validation, serialization, and error handling.
+- Handle missing or invalid stored data safely.
 
-## Rules
-
-- Always update both documents.
-- Never leave the report empty or claim incomplete work.
-- Do not write application code.
-- Follow approved requirements.
-- Do not mark the task complete until both documents are updated.
-
+## 4. Architectural Quality
+- Consider maintainability, usability, reliability, and security.
+- Identify dependencies, limitations, and potential risks.
+- Ensure architecture supports all approved functional requirements.
+- Avoid unnecessary frameworks, libraries, tools, and features.
+- Document significant architectural decisions and their rationale.

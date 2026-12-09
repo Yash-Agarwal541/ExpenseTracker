@@ -8,7 +8,6 @@ description: Reviews application code for defects and quality.
 ## Must Follow
 - Skill: `.github/skills/code-review/SKILL.md`
 - Prompt: `.github/prompts/code-review.prompt.md`
-- Instructions: `.github/copilot-instructions.md`
 - Coding standards: `.github/instructions/coding-standards.instructions.md`
 - Documentation: `.github/instructions/documentation.instructions.md`
 

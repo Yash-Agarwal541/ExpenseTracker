@@ -1,28 +1,31 @@
-
 ---
 name: release
-description: Prepare and verify the Expense Tracker release.
+description: Knowledge and guidelines for evaluating software release readiness and release quality.
 ---
 
 # Release Skill
 
-## Must Follow
-- Prompt: `.github/prompts/release.prompt.md`
-- Shared instructions: `.github/copilot-instructions.md`
-- Documentation: `.github/instructions/documentation.instructions.md`
+## 1. Release Readiness
+- Understand release criteria and required quality gates.
+- Verify that implementation, testing, and code review are completed.
+- Distinguish release blockers from known limitations.
+- Ensure critical issues are resolved before release approval.
 
-## Tasks
-1. Check verification and code review results.
-2. Confirm critical issues are resolved or documented.
-3. Verify project documentation.
-4. Update `CHANGELOG.md` and `README.md` if needed.
-5. Check Git status, branch and PR readiness.
-6. Update `docs/release-report.md`.
-7. Update `docs/agent-reports/release-agent-report.md`.
+## 2. Versioning and Release Notes
+- Follow consistent versioning practices.
+- Maintain meaningful changelog entries describing changes, fixes, and improvements.
+- Ensure release notes accurately reflect implemented functionality.
+- Keep README information consistent with the current application.
 
-## Rules
-- Always update both documents.
-- Never claim an unverified release.
-- Do not merge or push without authorization.
-- Complete only after both documents are updated.
+## 3. Git and PR Readiness
+- Understand branch status, uncommitted changes, and pull request readiness.
+- Verify that required changes are committed and reviewed.
+- Identify merge conflicts and outstanding review comments.
+- Never assume a merge or deployment has occurred without evidence.
 
+## 4. Release Quality
+- Verify required documentation and configuration.
+- Consider known defects, dependencies, and release risks.
+- Base readiness decisions on actual validation evidence.
+- Never claim a release is verified or complete without supporting evidence.
+- Require explicit human authorization before release execution.
